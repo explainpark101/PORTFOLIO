@@ -33,7 +33,7 @@ body {
 
 .artist-bio {
   color: #888888;
-  font-size: 22px;
+  font-size: 14px;
   margin: 0;
 }
 
@@ -166,6 +166,81 @@ body {
   margin: 0;
 }
 
+/* 📄 [About & Contact 페이지용 공통 컨테이너] 여백 및 정렬 스타일 추가 */
+.about-container,
+.contact-container {
+  flex: 1;
+  padding: 80px 80px;        /* 위아래 및 좌우 넉넉한 여백 확보 */
+  box-sizing: border-box;
+  max-width: 900px;          /* 텍스트가 너무 넓게 퍼지지 않도록 제한 */
+  overflow-y: auto;
+  height: auto;
+}
+
+.section-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+  border-bottom: 1px solid #222222;
+  padding-bottom: 10px;
+}
+
+.about-section {
+  margin-bottom: 50px;
+}
+
+.about-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #cccccc;
+  margin: 0;
+}
+
+.history-list,
+.contact-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history-list li {
+  font-size: 15px;
+  color: #cccccc;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 20px;
+}
+
+.history-list span {
+  color: #777777;
+  min-width: 50px;
+}
+
+.contact-desc {
+  font-size: 15px;
+  color: #cccccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.contact-links li {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #cccccc;
+}
+
+.contact-links a {
+  color: #ffffff;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.contact-links a:hover {
+  color: #888888;
+}
+
 /* 📱 모바일 기기 (768px 이하) */
 @media screen and (max-width: 768px) {
   body {
@@ -183,12 +258,10 @@ body {
     border-bottom: 1px solid #222222;
   }
 
-  /* 1. Digital & Kinetic Art와 Home 메뉴 사이 간격 넓히기 */
   .artist-bio {
     margin-bottom: 15px;
   }
 
-  /* 2. 모바일에서는 기둥 1, 2, 3번이 순서대로 1열 세로 정렬 */
   .gallery-container {
     flex-direction: column;
     padding: 30px 20px;
@@ -198,5 +271,11 @@ body {
   .gallery-column {
     width: 100%;
     gap: 20px;
+  }
+
+  /* 모바일 환경에서 About/Contact 여백 축소 */
+  .about-container,
+  .contact-container {
+    padding: 40px 20px;
   }
 }

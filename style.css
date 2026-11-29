@@ -33,7 +33,7 @@ body {
 
 .artist-bio {
   color: #888888;
-  font-size: 24px;
+  font-size: 14px;
   margin: 0;
 }
 
@@ -83,9 +83,9 @@ body {
   flex: 1;
   padding: 60px 40px;
   display: flex;
-  gap: 30px;                 /* 기둥 사이 간격 */
+  gap: 30px;
   box-sizing: border-box;
-  align-items: flex-start;   /* 기둥별로 위로 바짝 붙게 정렬 */
+  align-items: flex-start;
   height: auto;
 }
 
@@ -94,8 +94,8 @@ body {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 30px;                 /* 한 기둥 안에서 카드 끼리 위아래 간격 */
-  width: 0;                  /* 3개의 기둥 너비가 완전 동일하게 고정 */
+  gap: 30px;
+  width: 0;
 }
 
 /* 개별 작품 카드 */
@@ -107,7 +107,7 @@ body {
   background-color: #1a1a1a;
 }
 
-/* 이미지 박스 (세로 고정 없이 원래 비율대로 원본 유지) */
+/* 이미지 박스 */
 .media-box {
   position: relative;
   width: 100%;
@@ -118,7 +118,7 @@ body {
 
 .media-box img {
   width: 100%;
-  height: auto;              /* 비율 고정 해제 - 원본 세로 비율 그대로 출력 */
+  height: auto;
   display: block;
   transition: filter 0.3s ease, transform 0.3s ease;
 }
@@ -166,13 +166,13 @@ body {
   margin: 0;
 }
 
-/* 📄 [About & Contact 페이지용 공통 컨테이너] 여백 및 정렬 스타일 추가 */
+/* 📄 [About & Contact 페이지용 공통 컨테이너] 넉넉한 여백 및 정렬 스타일 */
 .about-container,
 .contact-container {
   flex: 1;
-  padding: 80px 80px;        /* 위아래 및 좌우 넉넉한 여백 확보 */
+  padding: 80px 80px;
   box-sizing: border-box;
-  max-width: 900px;          /* 텍스트가 너무 넓게 퍼지지 않도록 제한 */
+  max-width: 900px;
   overflow-y: auto;
   height: auto;
 }
@@ -208,7 +208,7 @@ body {
 .history-list li {
   font-size: 15px;
   color: #cccccc;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   display: flex;
   gap: 20px;
 }
@@ -216,6 +216,14 @@ body {
 .history-list span {
   color: #777777;
   min-width: 50px;
+}
+
+/* 영문 연혁 및 부가 설명 텍스트 스타일 */
+.history-list .en-text {
+  color: #777777;
+  font-size: 13px;
+  display: inline-block;
+  margin-top: 3px;
 }
 
 .contact-desc {
@@ -273,7 +281,6 @@ body {
     gap: 20px;
   }
 
-  /* 모바일 환경에서 About/Contact 여백 축소 */
   .about-container,
   .contact-container {
     padding: 40px 20px;

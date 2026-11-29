@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HyunJun Portfolio</title>
+  <title>Works - Jung HyunJun</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- 1. 왼쪽 고정 메뉴 영역 -->
+  <!-- 1. 왼쪽 고정 메뉴 영역 (메뉴 이름 Home) -->
   <header class="sidebar">
     <div>
       <h1 class="artist-name">Jung HyunJun</h1>
@@ -17,18 +17,48 @@
     
     <nav class="menu">
       <a href="index.html" class="active">Home</a>
-      <a href="works.html">Works</a>
+      <a href="works.html" class="works-link">Works</a> <!-- 나중에 작품별 상세 페이지 등이 생기면 옆에 추가하기 좋게 열어둔 공간입니다 -->
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
 
-  <!-- 2. 오른쪽 메인 영역: 분위기를 압도하는 대표 이미지 1장 -->
-  <main class="main-content">
-    <div class="hero-box">
-      <!-- 나중에 본인의 가장 자신 있는 대표 작품 사진 파일명으로 바꾸면 됩니다 -->
-      <img src="assets/HJ_PIC.jpg" alt="Face">
-    </div>
+  <!-- 2. 오른쪽 작품 갤러리 영역 (접속하자마자 바로 works 화면처럼 출력) -->
+  <main class="gallery-container">
+    
+    <!-- 작품 1 -->
+    <article class="work-card">
+      <div class="media-box">
+        <img src="assets/서릿빛_1_최종.jpg" alt="서릿빛">
+        <div class="work-overlay">
+          <h2 class="work-title">서릿빛</h2>
+          <p class="work-meta">Kinetic Light Installation, 2024</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 작품 2 -->
+    <article class="work-card">
+      <div class="media-box">
+        <img src="assets/그거아닌데최종.jpg" alt="Oops, Not That One!">
+        <div class="work-overlay">
+          <h2 class="work-title">Oops, Not That One!</h2>
+          <p class="work-meta">Interactive Light Installation, 2025</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 작품 3 -->
+    <article class="work-card">
+      <div class="media-box">
+        <img src="assets/V 최종.jpg" alt="V">
+        <div class="work-overlay">
+          <h2 class="work-title">V</h2>
+          <p class="work-meta">Kinetic Installation, 2025</p>
+        </div>
+      </div>
+    </article>
+
   </main>
 
 </body>

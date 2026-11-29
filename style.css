@@ -33,7 +33,7 @@ body {
 
 .artist-bio {
   color: #888888;
-  font-size: 40px;
+  font-size: 30px;
   margin: 0;
 }
 
@@ -183,7 +183,12 @@ body {
     border-bottom: 1px solid #222222;
   }
 
-  /* 모바일에서는 기둥 1, 2, 3번이 순서대로 1열 세로 정렬 */
+  /* 1. Digital & Kinetic Art와 Home 메뉴 사이 간격 넓히기 */
+  .artist-bio {
+    margin-bottom: 15px;
+  }
+
+  /* 2. 모바일에서는 기둥 1, 2, 3번이 순서대로 1열 세로 정렬 */
   .gallery-container {
     flex-direction: column;
     padding: 30px 20px;

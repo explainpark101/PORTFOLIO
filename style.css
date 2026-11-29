@@ -33,7 +33,7 @@ body {
 
 .artist-bio {
   color: #888888;
-  font-size: 18px;
+  font-size: 22px;
   margin: 0;
 }
 
@@ -56,27 +56,26 @@ body {
   font-weight: bold;
 }
 
-/* 🌊 갤러리 전체 컨테이너 (PC: 3열 그리드) */
+/* 🌊 갤러리 전체 컨테이너 (3열 세로 흐름 핀터레스트 스타일) */
 .gallery-container {
   flex: 1;
   padding: 60px 40px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  column-count: 3;
+  column-gap: 30px;
   box-sizing: border-box;
-  align-content: start;
   overflow-y: auto;
   height: 100vh;
 }
 
 /* 개별 작품 카드 */
 .work-card {
+  break-inside: avoid;
+  margin-bottom: 30px;
   position: relative;
   border-radius: 4px;
   overflow: hidden;
   width: 100%;
   background-color: #1a1a1a;
-  height: fit-content;
 }
 
 /* 이미지 박스 */
@@ -138,6 +137,88 @@ body {
   margin: 0;
 }
 
+/* 📄 About 및 Contact 페이지용 본문 컨테이너 여백 및 정렬 위치 설정 */
+.about-container,
+.contact-container {
+  flex: 1;
+  padding: 80px 80px;
+  box-sizing: border-box;
+  max-width: 900px;
+  overflow-y: auto;
+  height: auto;
+}
+
+.section-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+  border-bottom: 1px solid #222222;
+  padding-bottom: 10px;
+}
+
+.about-section {
+  margin-bottom: 50px;
+}
+
+.about-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #cccccc;
+  margin: 0;
+}
+
+.history-list,
+.contact-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history-list li {
+  font-size: 15px;
+  color: #cccccc;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 20px;
+}
+
+.history-list span {
+  color: #777777;
+  min-width: 50px;
+}
+
+.history-list .en-text {
+  color: #777777;
+  font-size: 13px;
+  display: inline-block;
+  margin-top: 3px;
+}
+
+.contact-desc {
+  font-size: 15px;
+  color: #cccccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.contact-links li {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #cccccc;
+}
+
+.contact-links a {
+  color: #ffffff;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.contact-links a:hover {
+  color: #888888;
+}
+
 /* 📱 모바일 기기 (768px 이하) */
 @media screen and (max-width: 768px) {
   body {
@@ -159,11 +240,21 @@ body {
     margin-bottom: 15px;
   }
 
+  /* 모바일에서는 다단 해제 후 1열 세로 정렬 */
   .gallery-container {
-    grid-template-columns: 1fr;
+    column-count: 1;
     padding: 30px 20px;
-    gap: 20px;
     height: auto;
     overflow-y: visible;
   }
+
+  .work-card {
+    margin-bottom: 20px;
+  }
+
+  .about-container,
+  .contact-container {
+    padding: 40px 20px;
+  }
 }
+```[cite: 3, 4]
